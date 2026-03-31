@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-secondary-fixed: #ffc4b1;
+  --color-surface-bright: #1f2b49;
+  --color-on-surface: #dee5ff;
+  --color-on-tertiary-fixed: #2c003f;
+  --color-on-primary-fixed: #003840;
+  --color-secondary: #fe7e4f;
+  --color-on-primary: #005762;
+  --color-surface-dim: #060e20;
+  --color-outline-variant: #40485d;
+  --color-surface: #060e20;
+  --color-primary-fixed-dim: #00d4ec;
+  --color-primary-container: #00e3fd;
+  --color-on-secondary: #491300;
+  --color-primary-dim: #00d4ec;
+  --color-outline: #6d758c;
+  --color-on-background: #dee5ff;
+  --color-surface-container: #0f1930;
+  --color-surface-container-highest: #192540;
+  --color-on-surface-variant: #a3aac4;
+  --color-inverse-surface: #faf8ff;
+  --color-tertiary: #d674ff;
+  --color-error: #ff716c;
+  --color-surface-tint: #81ecff;
+  --color-primary-fixed: #00e3fd;
+  --color-secondary-container: #8e2c01;
+  --color-primary: #81ecff;
+  --color-error-dim: #d7383b;
+  --color-tertiary-fixed-dim: #d97dff;
+  --color-tertiary-container: #be0dff;
+  --color-surface-container-lowest: #000000;
+  --color-tertiary-fixed: #e192ff;
+  --color-surface-variant: #192540;
+  --color-inverse-primary: #006976;
+  --color-surface-container-high: #141f38;
+  --color-error-container: #9f0519;
+  --color-on-secondary-container: #ffd2c3;
+  --color-secondary-dim: #f7794b;
+  --color-on-secondary-fixed: #621c00;
+  --color-on-error-container: #ffa8a3;
+  --color-on-primary-container: #004d57;
+  --color-surface-container-low: #091328;
+  --color-on-tertiary: #390050;
+  --color-tertiary-dim: #bb00fc;
+  --color-secondary-fixed-dim: #ffb196;
+  --color-on-error: #490006;
+  --color-background: #060e20;
+
+  --font-headline: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-label: 'Inter', sans-serif;
+
+  --radius-DEFAULT: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+  --radius-full: 9999px;
+}
+
+body {
+  background-color: #060e20;
+  font-family: 'Inter', sans-serif;
+  color: #dee5ff;
+}
+
+/* Liquid Glass Effect */
+.liquid-glass {
+  background: rgba(25, 37, 64, 0.4);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(109, 117, 140, 0.2);
+  border-left: 1px solid rgba(109, 117, 140, 0.2);
+}
+
+.glass-card {
+  background: rgba(25, 37, 64, 0.4);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(109, 117, 140, 0.15);
+}
+
+.glass-pillow {
+  background: rgba(25, 37, 64, 0.4);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(109, 117, 140, 0.2);
+  border-left: 1px solid rgba(109, 117, 140, 0.2);
+}
+
+.glass-inner-glow {
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+}
+
+.coach-bubble {
+  background: linear-gradient(135deg, rgba(254, 126, 79, 0.15) 0%, rgba(146, 47, 3, 0.1) 100%);
+  border: 1px solid rgba(254, 126, 79, 0.2);
+}
+
+.prospect-bubble {
+  background: rgba(129, 236, 255, 0.1);
+  border: 1px solid rgba(129, 236, 255, 0.2);
+}
+
+.neon-glow-cyan { filter: drop-shadow(0 0 8px rgba(129, 236, 255, 0.6)); }
+.neon-glow-coral { filter: drop-shadow(0 0 8px rgba(254, 126, 79, 0.6)); }
+
+.pillow-button {
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.2);
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(129, 236, 255, 0.1);
+  border-radius: 10px;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.liquid-blob {
+  position: absolute;
+  filter: blur(80px);
+  z-index: -1;
+  opacity: 0.15;
+  border-radius: 50%;
+}

@@ -1,0 +1,17 @@
+export const COLORS = {
+  primary: '#81ecff',
+  primaryContainer: '#00e3fd',
+  secondary: '#fe7e4f',
+  secondaryContainer: '#8e2c01',
+  tertiary: '#d674ff',
+  error: '#ff716c',
+  surface: '#060e20',
+  surfaceContainer: '#0f1930',
+  surfaceContainerHigh: '#141f38',
+  surfaceContainerHighest: '#192540',
+  onSurface: '#dee5ff',
+  onSurfaceVariant: '#a3aac4',
+  outline: '#6d758c',
+  outlineVariant: '#40485d',
+  inversePrimary: '#006976',
+};
